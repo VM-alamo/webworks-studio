@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600&display=swap');
+
+    :root { 
+     --cream: #f4efdf;
+      --paper: #fbf8ef;
+      --ink: #25251f;
+      --green: #4d6445;
+      --rust: #c66a45;
+      --line: #d7d0bd;
+      --beige: #efdcc8;
+      --orange: #c66a45;
+      --beige: #efdcc8;
+      --muted: #73766f;
+      --white: #ffffff;
+    }
+     
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"DM Sans",Arial,sans-serif; color:var(--ink); background:var(--cream); }
+    .site-header { border-bottom:1px solid var(--line); background:var(--paper); }
+    .header-inner { width:min(1120px,calc(100% - 2rem)); min-height:72px; margin-inline:auto; display:flex; align-items:center; justify-content:space-between; gap:2rem; }
+    .brand { display:flex; align-items:center; gap:10px; color:var(--ink); font-family:"Fraunces",serif; font-size:19px; font-weight:700; text-decoration:none; }
+    .brand-mark { width:38px; height:38px; border:1px solid var(--ink); border-radius:50%; display:grid; place-items:center; overflow:hidden; }
+    .brand-mark img { width:100%; height:100%; display:block; object-fit:cover; }
+    nav { margin-left:auto; }
+    .nav-list { display:flex; flex-wrap:wrap; gap:1rem; margin:0; padding:0; list-style:none; }
+    .nav-list a { color:var(--ink); text-decoration:none; font-size:14px; font-weight:700; }
+    nav a.active {
+         border-bottom:2px solid var(--rust); padding-bottom:6px; 
+        }
+    .order {
+         background:var(--ink)!important; color:white!important; border-radius:999px; padding:13px 21px; 
+        }
+    main {
+         min-height:calc(100vh - 82px); display:grid; grid-template-columns:42% 58%; 
+        }
+    .locations {
+         padding:58px 8% 48px 13%; background:var(--paper); 
+        }
+    .eyebrow {
+         color:var(--rust); font-size:12px; text-transform:uppercase; letter-spacing:.18em; font-weight:700; margin:0 0 10px; 
+        }
+    h1 {
+         font-family:"Fraunces",serif; font-size:58px; line-height:.96; margin:0 0 20px; font-weight:600; letter-spacing:-.02em; 
+        }
+    .intro {
+         color:var(--ink); opacity:.68; font-size:15px; line-height:1.7; max-width:460px; margin:0 0 30px; 
+        }
+    .location-card {
+         border-top:1px solid var(--line); padding:21px 0 18px; 
+        }
+    .location-card:last-child {
+         border-bottom:1px solid var(--line); 
+        }
+    .location-card.selected {
+         border-left:3px solid var(--rust); padding-left:20px; 
+        }
+    .location-card h2 {
+         font-family:"Fraunces",serif; font-size:25px; margin:0 0 8px; 
+        }
+    .location-card p {
+         margin:4px 0; color:var(--ink); opacity:.68; font-size:13px; line-height:1.45; 
+        }
+    .card-head {
+         display:flex; justify-content:space-between; align-items:flex-start; 
+        }
+    .status {
+         color:var(--green); font-size:11px; font-weight:700; background:var(--beige); padding:6px 9px; border-radius:999px; 
+        }
+    .details {
+         display:flex; gap:22px; margin-top:13px; 
+        }
+    .details a {
+         color:var(--ink); text-decoration:none; font-size:12px; font-weight:700; border-bottom:1px solid var(--ink); padding-bottom:3px; 
+        }
+    .map { 
+        position:relative; overflow:hidden; background:var(--beige); 
+    }
+    .map svg {
+         width:100%; height:100%; display:block; 
+        }
+    .pin {
+         position:absolute; width:38px; height:38px; margin:-19px 0 0 -19px; border-radius:50% 50% 50% 8px; background:var(--rust); transform:rotate(-45deg); box-shadow:0 5px 15px rgba(38,54,44,.25); }
+    .pin:after {
+         content:""; position:absolute; width:12px; height:12px; background:white; border-radius:50%; left:13px; top:13px; 
+        }
+    .pin.one {
+         left:54%; top:46%; } .pin.two { left:30%; top:71%; } .pin.three { left:74%; top:26%; 
+        }
+    .map-label {
+         position:absolute; left:5.5%; bottom:5.5%; background:var(--paper); border-radius:3px; padding:16px 19px; width:220px; box-shadow:0 12px 30px rgba(21,49,38,.12); 
+        }
+    .map-label strong {
+         display:block; font-family:"Fraunces",serif; font-size:19px; margin-bottom:5px; 
+        }
+    .map-label span {
+         font-size:12px; color:var(--ink); opacity:.68; 
+        }
+    @media (max-width:850px) { header { height:72px; } nav a:not(.order) { display:none; } main { grid-template-columns:1fr; } .locations { padding:42px 7%; } h1 { font-size:46px; } .map { min-height:420px; } }

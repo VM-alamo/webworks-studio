@@ -119,3 +119,12 @@ Potential content questions include:
 - social links.
 
 Do not solve missing-content problems by inventing facts.
+:root {
+      --cream: #f4efdf;
+      --paper: #fbf8ef;
+      --ink: #25251f;
+      --green: #4d6445;
+      --rust: #c66a45;
+      --line: #d7d0bd;
+
+    }
