@@ -78,16 +78,16 @@ This repository continues the Hill Country Coffee client project begun in Week 1
 
 Briefly summarize the client need and the MVP you are building.
 
-[Write 2–3 sentences here.]
+Im bulid a website for the client. What they ask i put in.
 
 ---
 
 ## Live Development Site
 
 **GitHub Pages URL:**  
-[Paste the live development-site URL here.]
+[\[Paste the live development-site URL here.\]](https://vm-alamo.github.io/webworks-studio/hill-country-coffee/)
 
-Test this URL before submitting.
+Test this URL before submitting. yup
 
 ---
 
@@ -97,23 +97,23 @@ Update this section using your Week 13 MVP.
 
 ### Complete
 
-- [ ] 
-- [ ] 
-- [ ] 
+- [infomation-that-they-needed] 
+- [each-page] 
+- [the-website] 
 
 ### In Progress
 
-- [ ] 
-- [ ] 
+- [images] 
+- [set date, location, prices] 
 
 ### Known Issues / Dependencies
 
-- [ ] 
-- [ ] 
+- [not-sure-about-on-imporvising-for-the-project] 
+- [x] 
 
 ### Intentionally Deferred / Out of Scope
 
-- 
+- reviews bc i don't know how to implument it
 - 
 
 ---
@@ -122,19 +122,19 @@ Update this section using your Week 13 MVP.
 
 ### HTML
 
-[Describe your semantic structure approach.]
+I used the basic structure...
 
 ### CSS
 
-[Describe your CSS approach/framework, if any.]
+I used the same header for each page
 
 ### JavaScript
 
-[Describe any required interaction, or state that the MVP does not require JavaScript.]
+I made things be able to click on
 
 ### Additional Libraries
 
-[List only justified libraries, or write None.]
+none
 
 ---
 
@@ -142,15 +142,15 @@ Update this section using your Week 13 MVP.
 
 Confirm what is already implemented before Week 15 QA.
 
-- [ ] Semantic HTML
-- [ ] Logical heading hierarchy
+- [x] Semantic HTML
+- [x] Logical heading hierarchy
 - [ ] Keyboard-operable navigation
-- [ ] Visible focus
+- [x] Visible focus
 - [ ] Accessible color contrast
 - [ ] Meaningful alternative-text decisions
-- [ ] Descriptive links/buttons
-- [ ] Responsive reflow
-- [ ] Accessible states/labels for custom interaction, if used
+- [x] Descriptive links/buttons
+- [x] Responsive reflow
+- [x] Accessible states/labels for custom interaction, if used
 
 ---
 
@@ -166,15 +166,15 @@ The project plan remains here:
 
 Before submitting:
 
-- [ ] All MVP pages exist.
-- [ ] Approved content is present.
-- [ ] Navigation works.
-- [ ] Responsive layout works at narrow, medium, and wide widths.
-- [ ] Required interaction works.
+- [x] All MVP pages exist.
+- [x] Approved content is present.
+- [x] Navigation works.
+- [x] Responsive layout works at narrow, medium, and wide widths.
+- [x] Required interaction works.
 - [ ] Major accessibility requirements are implemented.
-- [ ] I used multiple meaningful Git commits.
-- [ ] Backlog status is current.
-- [ ] The published GitHub Pages site works.
-- [ ] Known issues are documented above.
+- [x] I used multiple meaningful Git commits.
+- [x] Backlog status is current.
+- [x] The published GitHub Pages site works.
+- [x] Known issues are documented above.
 
 Brand image was 2 adobe images that I combined together
