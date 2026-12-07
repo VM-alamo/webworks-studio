@@ -1,4 +1,4 @@
-/*
+ /*
 WEBWORKS STUDIO — WEEK 14 PRODUCTION STARTER
 
 This stylesheet provides only a clean accessible baseline.
@@ -232,38 +232,46 @@ Recommended order:
 }
 
 .section-header{
-    display:flex;
-    justify-content:space-between;
+    width:min(1120px, calc(100% - 2rem));
+    margin-inline:auto;
+    display:grid;
+    grid-template-columns:auto 1fr auto;
+    gap:clamp(8px, 3vw, 32px);
     align-items:center;
-    padding:0 60px 20px;
+    padding:0 0 20px;
 }
 
 .section-header h2{
-    font-size:2rem;
+    margin:0;
+    font-size:clamp(1.25rem, 4vw, 2rem);
     font-family:"Fraunces", serif;
 }
 
 .feature-title{
-    font-size:2rem;
+    font-size:clamp(1.25rem, 4vw, 2rem);
     font-family:"Fraunces", serif;
+    text-align:center;
 }
 
 .menu-link{
     text-decoration:none;
     color:#000;
-    font-size:2rem;
+    font-size:clamp(1.25rem, 4vw, 2rem);
     font-family:"Fraunces", serif;
 }
 
 .product-grid{
-    display:flex;
-    justify-content:center;
+    width:min(1120px, calc(100% - 2rem));
+    margin-inline:auto;
+    display:grid;
+    grid-template-columns:repeat(4, minmax(0, 1fr));
     gap:40px;
 }
 
 .card{
-    width:250px;
-    height:250px;
+    width:100%;
+    min-height:250px;
+    padding:20px;
     border:1px solid #999;
     background:#fff;
     display:flex;
@@ -280,4 +288,26 @@ Recommended order:
 .card h3{
     font-size:1.5rem;
     font-family:"Fraunces", serif;
+}
+
+@media (max-width: 900px){
+    .product-grid{
+        grid-template-columns:repeat(2, minmax(0, 1fr));
+        gap:20px;
+    }
+}
+
+@media (max-width: 560px){
+    .section-header{
+        gap:8px;
+    }
+
+    .product-grid{
+        grid-template-columns:1fr;
+        gap:16px;
+    }
+
+    .card{
+        min-height:220px;
+    }
 }
